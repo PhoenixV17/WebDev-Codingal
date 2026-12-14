@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width">
+
+    <title>My Doctor's Appointment</title>
+
+</head>
+
+<body>
+
+    <h1>🏥 My Doctor's Appointment</h1>
+
+    <p>Fill in the form below to book your appointment!</p>
+
+    <hr>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Personal Details</legend>
+
+            <label>Your Name</label><br>
+
+            <input type="text" id="name" placeholder="Enter your full name"><br><br>
+
+            <label>Patient ID</label><br>
+
+            <input type="password" id="pid" placeholder="Your secret ID"><br><br>
+
+            <label>Date of Birth</label><br>
+
+            <input type="date" id="dob"><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Your Visit</legend>
+
+            <label>Choose your Doctor</label><br>
+
+            <select id="doctor">
+
+                <option value="">-- Select a doctor --</option>
+
+                <option value="dr-ray">Dr. Ray — General</option>
+
+                <option value="dr-lee">Dr. Lee — Teeth</option>
+
+                <option value="dr-sam">Dr. Sam — Eyes</option>
+
+                <option value="dr-phoenix">Dr. Phoenix — Throat</option>
+
+                <option value="dr-jin">Dr. Jin — Cold</option>
+
+                <option value="dr-mark">Dr. Mark — Fever</option>
+
+                <option value="dr-zenith">Dr. Zenith — Headache
+            
+                </option>
+            </select><br><br>
+
+            <label>Why are you visiting?</label><br>
+
+            <input type="radio" name="reason" value="fever"> Fever<br>
+
+            <input type="radio" name="reason" value="cold"> Cold<br>
+
+            <input type="radio" name="reason" value="checkup"> Checkup<br>
+
+            <input type="radio" name="reason" value="tooth"> Tooth Pain<br>
+
+<input type="radio" name="reason" value="throat"> Throat Pain<br>
+
+<input type="radio" name="reason" value="eyes"> Eyes<br>
+
+<input type="radio" name="reason" value="headache"> Headache<br><br>
+            <label>Any notes for the doctor?</label><br>
+
+            <textarea id="notes" rows="3" cols="35"
+                placeholder="e.g. I have had a sore throat for 2 days."></textarea><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Preferred Visit Day</legend>
+
+            <input type="checkbox" value="mon"> Monday<br>
+            <input type="checkbox" value="tue"> Tuesday<br>
+            <input type="checkbox" value="wed"> Wednesday<br>
+            <input type="checkbox" value="thu"> Thursday<br>
+            <input type="checkbox" value="fri"> Friday<br>
+<input type="checkbox" value="sat"> Saturday<br>
+<input type="checkbox" value="sun"> Sunday<br>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Book My Appointment">
+
+    </form>
+
+</body>
+
+</html>

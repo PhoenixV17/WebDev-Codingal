@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesome & Fresh | Food & Nutrition Blog</title>
+    <link rel="stylesheet" href="Food&nutrition.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🥑 Wholesome<span>&Fresh</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="#articles">Recipes & Guides</a></li>
+                    <li><a href="#tips">Nutrition Tips</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Featured Hero Post -->
+        <section id="featured" class="featured-post">
+            <img src="https://unsplash.com" alt="Colorful Buddha Bowl">
+            <div class="featured-content">
+                <span class="badge">Featured Guide</span>
+                <h1>How to Build the Ultimate Balanced Buddha Bowl</h1>
+                <p>
+                    Learn the simple formula for combining complex carbs, lean plant proteins, healthy fats,
+                    and vibrant micronutrients into one delicious, energy-boosting meal.
+                </p>
+                <div class="meta">
+                    <span>⏱️ 15 Min Prep</span>
+                    <span>🔥 480 kcal</span>
+                    <span>🥗 High Fiber</span>
+                </div>
+                <a href="#articles" class="btn">Read Full Guide</a>
+            </div>
+        </section>
+
+        <!-- Blog Grid + Sidebar Layout -->
+        <div class="blog-layout">
+
+            <!-- Latest Articles Grid -->
+            <section id="articles" class="articles-section">
+                <h2>Latest Recipes & Nutrition Science</h2>
+                <div class="articles-grid">
+
+                    <article class="card">
+                        <img src="https://unsplash.com" alt="Healthy Breakfast">
+                        <div class="card-body">
+                            <span class="category">Breakfast • 350 kcal</span>
+                            <h3>5 High-Protein Breakfasts That Keep You Full Until Lunch</h3>
+                            <p>Skip the mid-morning sugar crash with savory oats, Greek yogurt bowls, and veggie-packed
+                                scrambles.</p>
+                            <a href="#" class="read-more">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://unsplash.com" alt="Fresh Greens">
+                        <div class="card-body">
+                            <span class="category">Nutrition 101 • 5 Min Read</span>
+                            <h3>Micronutrients Explained: Why Eating the Rainbow Matters</h3>
+                            <p>Discover how different fruit and vegetable pigments protect your cells and support daily
+                                immunity.</p>
+                            <a href="#" class="read-more">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://unsplash.com" alt="Smoothie Bowl">
+                        <div class="card-body">
+                            <span class="category">Snacks • 280 kcal</span>
+                            <h3>Berry & Chia Seed Recovery Smoothie Bowl</h3>
+                            <p>Packed with omega-3s and antioxidants, this 5-minute blend is ideal after a tough
+                                workout.</p>
+                            <a href="#" class="read-more">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://unsplash.com" alt="Meal Prep">
+                        <div class="card-body">
+                            <span class="category">Meal Prep • Guide</span>
+                            <h3>Sunday Meal Prep: 3 Base Ingredients, 9 Different Meals</h3>
+                            <p>Save hours during busy weekdays by batch-cooking grains, roasted veggies, and versatile
+                                sauces.</p>
+                            <a href="#" class="read-more">Read Article →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Sidebar -->
+            <aside id="tips" class="sidebar">
+                <div class="widget">
+                    <h3>Daily Nutrition Habits</h3>
+                    <ul class="tips-list">
+                        <li><strong>Hydrate First:</strong> Drink a glass of water before your morning coffee or tea.
+                        </li>
+                        <li><strong>Half-Plate Rule:</strong> Fill half your lunch and dinner plates with non-starchy
+                            vegetables.</li>
+                        <li><strong>Smart Fats:</strong> Pair fat-soluble vitamins (A, D, E, K) with olive oil, nuts, or
+                            avocado.</li>
+                        <li><strong>Mindful Eating:</strong> Slow down and chew thoroughly to improve digestion and
+                            satiety.</li>
+                    </ul>
+                </div>
+
+                <div class="widget newsletter">
+                    <h3>Weekly Meal Ideas</h3>
+                    <p>Get 3 healthy recipes and a grocery list sent to your inbox every Sunday.</p>
+                    <form onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Wholesome & Fresh Blog • Built in Visual Studio Code</p>
+    </footer>
+
+</body>
+
+</html>

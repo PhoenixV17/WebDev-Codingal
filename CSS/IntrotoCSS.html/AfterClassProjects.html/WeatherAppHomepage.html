@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="WeatherAppHomepage.css" />
+</head>
+
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., Chennai)" spellcheck="false" />
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="error" id="error-msg">City not found. Please try again.</div>
+
+        <div class="weather" id="weather-box">
+            <div class="weather-icon" id="weather-icon">☀️</div>
+            <h1 class="temp" id="temp">--°C</h1>
+            <h2 class="city" id="city">Search a city</h2>
+            <p class="condition" id="condition">--</p>
+
+            <div class="details">
+                <div class="col">
+                    <span class="detail-icon">💧</span>
+                    <div>
+                        <p class="humidity" id="humidity">--%</p>
+                        <p class="label">Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <span class="detail-icon">💨</span>
+                    <div>
+                        <p class="wind" id="wind">-- km/h</p>
+                        <p class="label">Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
